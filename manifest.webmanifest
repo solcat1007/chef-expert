@@ -1,0 +1,12 @@
+{
+  "name": "智能菜谱搭配专家系统",
+  "short_name": "菜谱专家",
+  "description": "根据食材、口味、场景与忌口推理推荐菜谱的专家系统",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3b1d0e",
+  "theme_color": "#3b1d0e",
+  "lang": "zh-CN",
+  "icons": []
+}
